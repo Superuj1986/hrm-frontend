@@ -1,0 +1,210 @@
+@import "tailwindcss";
+
+.slide-left .ant-modal {
+    transform: translateX(-30%) !important;
+}
+
+.employee-modal .ant-modal {
+    transform: translateX(30%) !important;
+}
+
+/* Employee Detail Page Styles */
+.table-row-light {
+    background-color: #fafafa;
+}
+
+.table-row-dark {
+    background-color: #ffffff;
+}
+
+.table-row-light:hover,
+.table-row-dark:hover {
+    background-color: #e6f7ff !important;
+    transform: translateY(-1px);
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    transition: all 0.3s ease;
+}
+
+.ant-card {
+    transition: all 0.3s ease;
+}
+
+.ant-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 12px 40px rgba(0,0,0,0.15) !important;
+}
+
+.ant-avatar {
+    transition: all 0.3s ease;
+}
+
+.ant-avatar:hover {
+    transform: scale(1.05);
+}
+
+.ant-tag {
+    border-radius: 20px;
+    padding: 4px 12px;
+    font-weight: 500;
+    transition: all 0.3s ease;
+}
+
+.ant-tag:hover {
+    transform: scale(1.05);
+}
+
+.ant-statistic-title {
+    font-weight: 600;
+    letter-spacing: 0.5px;
+}
+
+.ant-statistic-content {
+    font-weight: 700;
+}
+
+.ant-tabs-tab {
+    border-radius: 6px 6px 0 0;
+    transition: all 0.3s ease;
+}
+
+.ant-tabs-tab:hover {
+    background-color: #f5f5f5;
+}
+
+.ant-tabs-tab.ant-tabs-tab-active {
+    background: #1890ff;
+    color: white;
+}
+
+.ant-tabs-tab.ant-tabs-tab-active .ant-tabs-tab-btn {
+    color: white;
+}
+
+.ant-badge-count {
+    background: #1890ff;
+    border-radius: 8px;
+    font-weight: 500;
+}
+
+.ant-table-thead > tr > th {
+    background: #fafafa;
+    font-weight: 600;
+    color: #262626;
+    border-bottom: 1px solid #e8e8e8;
+}
+
+.ant-table-tbody > tr > td {
+    border-bottom: 1px solid #f0f0f0;
+    transition: all 0.3s ease;
+}
+
+.ant-space-item {
+    display: flex;
+    align-items: center;
+}
+
+.ant-divider {
+    border-color: #e8e8e8;
+}
+
+.custom-sidebar-menu .ant-menu-item {
+    margin: 4px 8px !important;
+    border-radius: 8px !important;
+    transition: all 0.3s ease !important;
+    height: 40px !important;
+    line-height: 40px !important;
+    color: #374151 !important;
+}
+
+.custom-sidebar-menu .ant-menu-item:hover {
+    background-color: rgba(59, 130, 246, 0.1) !important;
+    color: #3b82f6 !important;
+    transform: translateX(4px) !important;
+}
+
+.custom-sidebar-menu .ant-menu-item-selected {
+    background-color: rgba(59, 130, 246, 0.15) !important;
+    color: #3b82f6 !important;
+    border-right: 3px solid #3b82f6 !important;
+}
+
+.custom-sidebar-menu .ant-menu-submenu-title {
+    margin: 4px 8px !important;
+    border-radius: 8px !important;
+    transition: all 0.3s ease !important;
+    height: 40px !important;
+    line-height: 40px !important;
+    color: #374151 !important;
+}
+
+.custom-sidebar-menu .ant-menu-submenu-title:hover {
+    background-color: rgba(59, 130, 246, 0.1) !important;
+    color: #3b82f6 !important;
+    transform: translateX(4px) !important;
+}
+
+.custom-sidebar-menu .ant-menu-submenu-open > .ant-menu-submenu-title {
+    background-color: rgba(59, 130, 246, 0.1) !important;
+    color: #3b82f6 !important;
+}
+
+.custom-sidebar-menu .ant-menu-sub {
+    background-color: rgba(249, 250, 251, 0.8) !important;
+    border-radius: 8px !important;
+    margin: 4px 8px !important;
+    border: 1px solid #e5e7eb !important;
+}
+
+.custom-sidebar-menu .ant-menu-sub .ant-menu-item {
+    margin: 2px 4px !important;
+    border-radius: 6px !important;
+    height: 36px !important;
+    line-height: 36px !important;
+    font-size: 13px !important;
+    color: #6b7280 !important;
+}
+
+.custom-sidebar-menu .ant-menu-sub .ant-menu-item:hover {
+    background-color: rgba(59, 130, 246, 0.1) !important;
+    color: #3b82f6 !important;
+    transform: translateX(2px) !important;
+}
+
+.custom-sidebar-menu .ant-menu-sub .ant-menu-item-selected {
+    background-color: rgba(59, 130, 246, 0.2) !important;
+    color: #3b82f6 !important;
+    border-right: 2px solid #3b82f6 !important;
+}
+
+.custom-sidebar-menu::-webkit-scrollbar {
+    width: 4px;
+}
+
+.custom-sidebar-menu::-webkit-scrollbar-track {
+    background: rgba(229, 231, 235, 0.5);
+    border-radius: 2px;
+}
+
+.custom-sidebar-menu::-webkit-scrollbar-thumb {
+    background: rgba(59, 130, 246, 0.4);
+    border-radius: 2px;
+}
+
+.custom-sidebar-menu::-webkit-scrollbar-thumb:hover {
+    background: rgba(59, 130, 246, 0.6);
+}
+
+@media (max-width: 768px) {
+    .ant-avatar {
+        width: 80px !important;
+        height: 80px !important;
+    }
+    
+    .ant-statistic-title {
+        font-size: 12px;
+    }
+    
+    .ant-statistic-content-value {
+        font-size: 20px;
+    }
+}

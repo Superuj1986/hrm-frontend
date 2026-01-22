@@ -1,0 +1,83 @@
+export const ALL_PERMISSIONS = {
+    EMPLOYEE: [
+        "EMPLOYEE_READ",
+        "EMPLOYEE_CREATE",
+        "EMPLOYEE_UPDATE",
+        "EMPLOYEE_DELETE",
+    ],
+    DEPARTMENT: [
+        "DEPARTMENT_READ",
+        "DEPARTMENT_CREATE",
+        "DEPARTMENT_UPDATE",
+        "DEPARTMENT_DELETE",
+    ],
+    POSITION: [
+        "POSITION_READ",
+        "POSITION_CREATE",
+        "POSITION_UPDATE",
+        "POSITION_DELETE",
+    ],
+    ORGANIZATION: [
+        "ORGANIZATION_READ",
+        "ORGANIZATION_CREATE",
+        "ORGANIZATION_UPDATE",
+        "ORGANIZATION_DELETE",
+    ],
+    CONTRACT: [
+        "CONTRACT_READ",
+        "CONTRACT_CREATE",
+        "CONTRACT_UPDATE",
+        "CONTRACT_DELETE",
+    ],
+    ALLOWANCE: [
+        "ALLOWANCE_READ",
+        "ALLOWANCE_CREATE",
+        "ALLOWANCE_UPDATE",
+        "ALLOWANCE_DELETE",
+    ],
+    PAYROLL: [
+        "PAYROLL_READ",
+        "PAYROLL_CREATE",
+        "PAYROLL_UPDATE",
+        "PAYROLL_DELETE",
+        "PAYROLL_PAY",
+    ],
+    PERFORMANCE_REVIEW: [
+        "PERFORMANCE_REVIEW_READ",
+        "PERFORMANCE_REVIEW_CREATE",
+        "PERFORMANCE_REVIEW_UPDATE",
+        "PERFORMANCE_REVIEW_DELETE",
+    ],
+    REQUITAL: [
+        "REQUITAL_READ",
+        "REQUITAL_CREATE",
+        "REQUITAL_UPDATE",
+        "REQUITAL_DELETE",
+    ],
+    USER: [
+        "USER_READ",
+        "USER_CREATE",
+        "USER_UPDATE",
+        "USER_DELETE",
+    ],
+    ROLE: [
+        "ROLE_READ",
+        "ROLE_CREATE",
+        "ROLE_UPDATE",
+        "ROLE_DELETE",
+    ],
+    OTHER: [],
+};
+
+export const MENU_PERMISSIONS = {
+    DASHBOARD_VIEW: null,
+    EMPLOYEES_VIEW: "EMPLOYEE_READ",
+    ORGANIZATION_VIEW: "ORGANIZATION_READ", 
+    CONTRACTS_VIEW: "CONTRACT_READ",
+    PAYROLL_VIEW: "PAYROLL_READ",
+    PERFORMANCE_VIEW: "PERFORMANCE_REVIEW_READ",
+    REQUITAL_VIEW: "REQUITAL_READ",
+    REPORTS_VIEW: null,
+    ADMIN_ACCESS: "USER_READ",
+    ROLES_VIEW: "ROLE_READ"
+};

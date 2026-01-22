@@ -1,0 +1,953 @@
+/* Global styles to fix horizontal scrollbar issues */
+
+/* Remove horizontal scrollbar from body and html */
+html, body {
+    overflow-x: hidden !important;
+    max-width: 100vw !important;
+}
+
+/* Ensure main app container doesn't cause horizontal scroll */
+#root {
+    max-width: 100vw !important;
+    overflow-x: hidden !important;
+}
+
+/* Fix for Ant Design layout components */
+.ant-layout {
+    max-width: 100vw !important;
+    overflow-x: hidden !important;
+}
+
+.ant-layout-content {
+    max-width: 100vw !important;
+    overflow-x: hidden !important;
+}
+
+/* Fix for table containers */
+.ant-table-wrapper {
+    max-width: 100% !important;
+    overflow-x: auto !important;
+}
+
+.ant-table {
+    width: 100% !important;
+    max-width: 100% !important;
+}
+
+.ant-table-content {
+    overflow-x: auto !important;
+}
+
+.ant-table-body {
+    overflow-x: auto !important;
+}
+
+/* Fix for card containers */
+.ant-card {
+    max-width: 100% !important;
+}
+
+.ant-card-body {
+    max-width: 100% !important;
+    overflow-x: hidden !important;
+}
+
+/* Fix for row and col components */
+.ant-row {
+    max-width: 100% !important;
+    margin-left: 0 !important;
+    margin-right: 0 !important;
+}
+
+.ant-col {
+    padding-left: 8px !important;
+    padding-right: 8px !important;
+    max-width: 100% !important;
+}
+
+/* Fix for space components */
+.ant-space {
+    max-width: 100% !important;
+}
+
+.ant-space-item {
+    max-width: 100% !important;
+}
+
+/* Fix for button groups */
+.ant-btn-group {
+    max-width: 100% !important;
+}
+
+/* Fix for input groups */
+.ant-input-group {
+    max-width: 100% !important;
+}
+
+/* Fix for form components */
+.ant-form {
+    max-width: 100% !important;
+}
+
+.ant-form-item {
+    max-width: 100% !important;
+}
+
+/* Fix for modal components */
+.ant-modal {
+    max-width: 95vw !important;
+}
+
+.ant-modal-content {
+    max-width: 100% !important;
+    overflow-x: hidden !important;
+}
+
+.ant-modal-body {
+    max-width: 100% !important;
+    overflow-x: hidden !important;
+}
+
+/* Fix for tabs */
+.ant-tabs {
+    max-width: 100% !important;
+}
+
+.ant-tabs-content-holder {
+    max-width: 100% !important;
+    overflow-x: hidden !important;
+}
+
+/* Fix for page containers */
+.page-container {
+    max-width: 100vw !important;
+    overflow-x: hidden !important;
+    padding: 0 16px !important;
+}
+
+/* Fix for specific problematic elements */
+.ant-table-thead > tr > th,
+.ant-table-tbody > tr > td {
+    max-width: 200px !important;
+    overflow: hidden !important;
+    text-overflow: ellipsis !important;
+    white-space: nowrap !important;
+}
+
+/* Ensure all containers respect viewport width */
+* {
+    box-sizing: border-box !important;
+}
+
+/* Fix for flex containers */
+.ant-flex {
+    max-width: 100% !important;
+}
+
+/* Fix for grid containers */
+.ant-grid {
+    max-width: 100% !important;
+}
+
+/* Utility class to prevent horizontal scroll */
+.no-horizontal-scroll {
+    overflow-x: hidden !important;
+    max-width: 100vw !important;
+}
+
+/* Fix for specific table columns that might cause overflow */
+.ant-table-column-title {
+    max-width: 150px !important;
+    overflow: hidden !important;
+    text-overflow: ellipsis !important;
+    white-space: nowrap !important;
+}
+
+/* Additional fixes for common overflow issues */
+.ant-table-tbody > tr > td {
+    max-width: 200px !important;
+    overflow: hidden !important;
+    text-overflow: ellipsis !important;
+    white-space: nowrap !important;
+}
+
+/* Fix for specific problematic components */
+.ant-card-head {
+    max-width: 100% !important;
+    overflow-x: hidden !important;
+}
+
+.ant-card-extra {
+    max-width: 100% !important;
+    overflow-x: hidden !important;
+}
+
+/* Fix for search and filter components */
+.ant-input-search {
+    max-width: 100% !important;
+}
+
+.ant-select {
+    max-width: 100% !important;
+}
+
+/* Fix for button groups that might overflow */
+.ant-btn-group > .ant-btn {
+    max-width: 200px !important;
+    overflow: hidden !important;
+    text-overflow: ellipsis !important;
+}
+
+/* Fix for pagination */
+.ant-pagination {
+    max-width: 100% !important;
+    overflow-x: hidden !important;
+}
+
+/* Fix for tabs content */
+.ant-tabs-tabpane {
+    max-width: 100% !important;
+    overflow-x: hidden !important;
+}
+
+/* Fix for form items */
+.ant-form-item-control {
+    max-width: 100% !important;
+    overflow-x: hidden !important;
+}
+
+/* Fix for statistics components */
+.ant-statistic {
+    max-width: 100% !important;
+    overflow-x: hidden !important;
+}
+
+/* Fix for avatar groups */
+.ant-avatar-group {
+    max-width: 100% !important;
+    overflow-x: hidden !important;
+}
+
+/* Fix for tag groups */
+.ant-tag {
+    max-width: 150px !important;
+    overflow: hidden !important;
+    text-overflow: ellipsis !important;
+    white-space: nowrap !important;
+}
+/* Organization Tree custom styles */
+.ant-tree .ant-tree-treenode {
+    padding: 4px 0;
+}
+
+.ant-tree .ant-tree-node-content-wrapper {
+    border-radius: 6px;
+    padding: 0;
+    margin: 2px 0;
+    transition: all 0.3s ease;
+}
+
+.ant-tree .ant-tree-node-content-wrapper:hover {
+    background-color: #f0f9ff;
+}
+
+.ant-tree .ant-tree-node-content-wrapper.ant-tree-node-selected {
+    background-color: #e6f7ff;
+}
+
+.ant-tree .ant-tree-switcher {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.ant-tree-show-line .ant-tree-switcher {
+    background: transparent;
+}
+
+/* Tree node custom styling */
+.organization-tree-node {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 8px 12px;
+    border-radius: 8px;
+    background: #fafafa;
+    border: 1px solid #e8e8e8;
+    margin: 2px 0;
+    transition: all 0.3s ease;
+}
+
+.organization-tree-node:hover {
+    background: #f0f9ff;
+    border-color: #91d5ff;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.organization-tree-node .node-actions {
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+.organization-tree-node:hover .node-actions {
+    opacity: 1;
+}
+
+/* Tree line improvements */
+.ant-tree-show-line .ant-tree-indent-unit::before {
+    border-left: 1px dashed #d9d9d9;
+}
+
+.ant-tree-show-line .ant-tree-switcher-line-icon {
+    color: #d9d9d9;
+}
+
+/* Table row styles for consistency */
+.table-row-light {
+    background-color: #fafafa;
+}
+
+.table-row-dark {
+    background-color: #ffffff;
+}
+
+.table-row-light:hover,
+.table-row-dark:hover {
+    background-color: #e6f7ff !important;
+}
+
+/* Custom sidebar menu styles */
+.custom-sidebar-menu .ant-menu-item {
+    margin: 4px 8px !important;
+    border-radius: 8px !important;
+    height: auto !important;
+    line-height: 1.4 !important;
+    padding: 8px 12px !important;
+}
+
+.custom-sidebar-menu .ant-menu-submenu {
+    margin: 4px 8px !important;
+}
+
+.custom-sidebar-menu .ant-menu-submenu > .ant-menu-submenu-title {
+    border-radius: 8px !important;
+    margin: 0 !important;
+    padding: 8px 12px !important;
+    height: auto !important;
+    line-height: 1.4 !important;
+}
+
+.custom-sidebar-menu .ant-menu-item-selected {
+    background-color: #e6f7ff !important;
+    color: #1890ff !important;
+}
+
+.custom-sidebar-menu .ant-menu-item:hover {
+    background-color: #f0f0f0 !important;
+}
+
+.custom-sidebar-menu .ant-menu-submenu-title:hover {
+    background-color: #f0f0f0 !important;
+}
+/* Organization Chart specific styles */
+.organization-node-card {
+    position: relative;
+    transition: all 0.3s ease;
+}
+
+.organization-node-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 24px rgba(0,0,0,0.15) !important;
+}
+
+.organization-node-card:hover .node-actions {
+    opacity: 1 !important;
+}
+
+.organization-node-card .node-actions {
+    position: absolute;
+    top: 8px;
+    right: 8px;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+    background: rgba(255, 255, 255, 0.9);
+    border-radius: 6px;
+    padding: 2px;
+    backdrop-filter: blur(4px);
+}
+
+/* Department column styling */
+.department-column {
+    border: 1px dashed #d9d9d9;
+    border-radius: 12px;
+    padding: 16px;
+    background: #fafafa;
+    min-height: 300px;
+    transition: all 0.3s ease;
+}
+
+.department-column:hover {
+    border-color: #91d5ff;
+    background: #f0f9ff;
+}
+
+/* Connecting lines */
+.org-connecting-line {
+    background: linear-gradient(90deg, #d9d9d9 0%, #91d5ff 50%, #d9d9d9 100%);
+    animation: pulse 2s ease-in-out infinite alternate;
+}
+
+@keyframes pulse {
+    0% {
+        opacity: 0.6;
+    }
+    100% {
+        opacity: 1;
+    }
+}
+
+/* Director cards special styling */
+.director-card {
+    background: linear-gradient(135deg, #fff2f0 0%, #ffebe6 100%);
+    border: 2px solid #ff7875;
+    box-shadow: 0 4px 12px rgba(255, 77, 79, 0.2);
+}
+
+/* Department cards special styling */
+.department-card {
+    background: linear-gradient(135deg, #f0f9ff 0%, #e6f7ff 100%);
+    border: 2px solid #40a9ff;
+    box-shadow: 0 4px 12px rgba(24, 144, 255, 0.2);
+}
+
+/* Position cards special styling */
+.position-card {
+    background: linear-gradient(135deg, #f6ffed 0%, #d9f7be 100%);
+    border: 2px solid #73d13d;
+    box-shadow: 0 4px 12px rgba(82, 196, 26, 0.2);
+}
+
+/* Responsive adjustments for organization chart */
+@media (max-width: 768px) {
+    .organization-node-card {
+        margin-bottom: 12px;
+    }
+    
+    .department-column {
+        margin-bottom: 20px;
+    }
+    
+    .org-connecting-line {
+        display: none;
+    }
+}
+
+/* Animation for node appearance */
+@keyframes nodeAppear {
+    0% {
+        opacity: 0;
+        transform: scale(0.8) translateY(20px);
+    }
+    100% {
+        opacity: 1;
+        transform: scale(1) translateY(0);
+    }
+}
+
+.organization-node-card {
+    animation: nodeAppear 0.5s ease-out;
+}
+
+/* Hover effects for better UX */
+.organization-node-card .ant-avatar {
+    transition: all 0.3s ease;
+}
+
+.organization-node-card:hover .ant-avatar {
+    transform: scale(1.1);
+}
+
+/* Selected node highlighting */
+.organization-node-card.selected {
+    border-color: #1890ff !important;
+    box-shadow: 0 0 0 2px rgba(24, 144, 255, 0.2) !important;
+}
+/* Bulk Add Form Styles */
+.bulk-add-modal .ant-modal-body {
+    max-height: 70vh;
+    overflow-y: auto;
+}
+
+.position-card {
+    transition: all 0.3s ease;
+    border-radius: 8px;
+}
+
+.position-card:hover {
+    box-shadow: 0 4px 12px rgba(82, 196, 26, 0.2);
+    transform: translateY(-2px);
+}
+
+.add-position-btn {
+    transition: all 0.3s ease;
+    border-style: dashed;
+    border-width: 2px;
+}
+
+.add-position-btn:hover {
+    border-color: #52c41a !important;
+    color: #52c41a !important;
+    background: #f6ffed !important;
+    transform: translateY(-1px);
+}
+
+/* Form List Animation */
+.ant-form-list-item {
+    animation: slideInUp 0.3s ease-out;
+}
+
+@keyframes slideInUp {
+    0% {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Bulk Add Button Special Styling */
+.bulk-add-button {
+    background: linear-gradient(135deg, #52c41a 0%, #73d13d 100%);
+    border: none;
+    box-shadow: 0 2px 8px rgba(82, 196, 26, 0.3);
+    transition: all 0.3s ease;
+}
+
+.bulk-add-button:hover {
+    background: linear-gradient(135deg, #73d13d 0%, #95de64 100%);
+    box-shadow: 0 4px 12px rgba(82, 196, 26, 0.4);
+    transform: translateY(-1px);
+}
+
+/* Position Counter Badge */
+.position-counter {
+    background: #52c41a;
+    color: white;
+    border-radius: 50%;
+    width: 24px;
+    height: 24px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+/* Form Section Dividers */
+.form-section-divider {
+    margin: 24px 0 16px 0;
+    border-color: #d9f7be;
+}
+
+.form-section-divider .ant-divider-inner-text {
+    color: #52c41a;
+    font-weight: 600;
+}
+
+/* Responsive adjustments for bulk form */
+@media (max-width: 768px) {
+    .bulk-add-modal {
+        width: 95vw !important;
+        max-width: none !important;
+    }
+    
+    .bulk-add-modal .ant-modal-body {
+        padding: 16px;
+    }
+    
+    .position-card {
+        margin-bottom: 12px;
+    }
+}
+/* Horizontal Scroll for Organization Chart */
+.org-horizontal-scroll {
+    overflow-x: auto;
+    overflow-y: hidden;
+    padding-bottom: 16px;
+    margin-bottom: 16px;
+    scrollbar-width: thin;
+    scrollbar-color: #d9d9d9 #f0f0f0;
+}
+
+.org-horizontal-scroll::-webkit-scrollbar {
+    height: 8px;
+}
+
+.org-horizontal-scroll::-webkit-scrollbar-track {
+    background: #f0f0f0;
+    border-radius: 4px;
+}
+
+.org-horizontal-scroll::-webkit-scrollbar-thumb {
+    background: #d9d9d9;
+    border-radius: 4px;
+    transition: background 0.3s ease;
+}
+
+.org-horizontal-scroll::-webkit-scrollbar-thumb:hover {
+    background: #bfbfbf;
+}
+
+/* Department flex container */
+.org-departments-flex {
+    display: flex;
+    gap: 24px;
+    min-width: fit-content;
+    padding-left: 16px;
+    padding-right: 16px;
+}
+
+/* Individual department column in horizontal layout */
+.org-department-item {
+    min-width: 200px;
+    max-width: 240px;
+    flex-shrink: 0;
+    transition: transform 0.3s ease;
+}
+
+.org-department-item:hover {
+    transform: translateY(-2px);
+}
+
+/* Scroll indicator styling */
+.scroll-indicator {
+    text-align: center;
+    color: #8c8c8c;
+    font-size: 12px;
+    margin-top: 8px;
+    padding: 8px;
+    background: linear-gradient(90deg, transparent 0%, #f0f0f0 20%, #f0f0f0 80%, transparent 100%);
+    border-radius: 16px;
+    animation: fadeInOut 3s ease-in-out infinite;
+}
+
+@keyframes fadeInOut {
+    0%, 100% { opacity: 0.6; }
+    50% { opacity: 1; }
+}
+
+/* Connecting line adjustments for horizontal layout */
+.org-horizontal-connecting-line {
+    position: absolute;
+    bottom: 0;
+    left: '50%';
+    transform: translateX(-50%);
+    height: 2px;
+    background: linear-gradient(90deg, transparent 0%, #d9d9d9 20%, #91d5ff 50%, #d9d9d9 80%, transparent 100%);
+    animation: pulse 2s ease-in-out infinite alternate;
+}
+
+/* Mobile responsive for horizontal scroll */
+@media (max-width: 768px) {
+    .org-department-item {
+        min-width: 160px;
+        max-width: 200px;
+    }
+    
+    .org-departments-flex {
+        gap: 12px;
+        padding-left: 8px;
+        padding-right: 8px;
+    }
+    
+    .scroll-indicator {
+        font-size: 11px;
+        padding: 6px;
+    }
+}
+
+/* Smooth scroll behavior */
+.org-horizontal-scroll {
+    scroll-behavior: smooth;
+}
+
+/* Focus styles for accessibility */
+.org-department-item:focus-within {
+    outline: 2px solid #1890ff;
+    outline-offset: 2px;
+    border-radius: 12px;
+}
+
+/* Enhanced department column for horizontal layout */
+.department-column {
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    padding: 10px;
+    border: 1px dashed #d9d9d9;
+    border-radius: 8px;
+    background: #fafafa;
+    min-height: 180px;
+    transition: all 0.3s ease;
+}
+
+.department-column:hover {
+    border-color: #91d5ff;
+    background: #f0f9ff;
+}
+
+/* Ensure positions section takes remaining space */
+.department-column > div:last-child {
+    flex: 1;
+}
+/* Compact Organization Node Cards */
+.organization-node-card.compact {
+    min-height: 50px !important;
+    padding: 4px !important;
+}
+
+.organization-node-card.compact .ant-card-body {
+    padding: 6px !important;
+}
+
+.organization-node-card.compact-large {
+    min-height: 70px !important;
+    padding: 6px !important;
+}
+
+.organization-node-card.compact-large .ant-card-body {
+    padding: 8px !important;
+}
+
+/* Compact avatar and text sizing */
+.compact-node-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 2px;
+    height: 100%;
+}
+
+.compact-node-text {
+    text-align: center;
+    line-height: 1.2;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 2px;
+}
+
+.compact-node-name {
+    font-size: 12px;
+    font-weight: 600;
+    margin: 0;
+    max-width: 100%;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    text-align: center;
+}
+
+.compact-node-name.large {
+    font-size: 14px;
+}
+
+.compact-node-tag {
+    font-size: 10px !important;
+    padding: 0 6px !important;
+    line-height: 16px !important;
+    margin: 0 !important;
+    text-align: center;
+}
+
+.compact-node-code {
+    font-size: 9px !important;
+    opacity: 0.8;
+    margin: 0 !important;
+    text-align: center;
+    display: block;
+}
+
+/* Node detail popup styling */
+.node-detail-popup .ant-modal-header {
+    padding: 16px 24px 12px 24px;
+    border-bottom: 1px solid #f0f0f0;
+}
+
+.node-detail-popup .ant-modal-body {
+    padding: 0 24px 24px 24px;
+}
+
+.node-detail-section {
+    background: #fafafa;
+    padding: 12px;
+    border-radius: 6px;
+    margin-top: 8px;
+}
+
+.node-detail-label {
+    font-size: 12px;
+    color: #8c8c8c;
+    margin-bottom: 4px;
+}
+
+.node-detail-value {
+    font-weight: 500;
+    color: #1f2937;
+}
+
+/* Remove extra scrollbars */
+.org-chart-container {
+    overflow: visible !important;
+}
+
+.org-chart-container .ant-card-body {
+    overflow: visible !important;
+}
+
+/* Ensure only one horizontal scroll */
+.main-content-wrapper {
+    overflow-x: hidden !important;
+}
+
+.organization-chart-wrapper {
+    overflow-x: visible !important;
+}
+/* Employee list in organization chart */
+.position-employee-list {
+    margin-top: 4px;
+    padding: 6px;
+    background: #f0f9ff;
+    border-radius: 4px;
+    border: 1px solid #e6f7ff;
+    transition: all 0.3s ease;
+}
+
+.position-employee-list:hover {
+    background: #e6f7ff;
+    border-color: #91d5ff;
+}
+
+.employee-list-header {
+    font-size: 10px;
+    color: #1890ff;
+    font-weight: bold;
+    display: block;
+    margin-bottom: 2px;
+}
+
+.employee-list-item {
+    font-size: 9px;
+    color: #666;
+    line-height: 1.2;
+    display: block;
+    padding: 1px 0;
+    transition: color 0.3s ease;
+}
+
+.employee-list-item:hover {
+    color: #1890ff;
+}
+
+.employee-list-more {
+    font-size: 9px;
+    color: #999;
+    font-style: italic;
+}
+
+/* Employee detail in popup */
+.employee-detail-card {
+    display: flex;
+    align-items: center;
+    padding: 6px;
+    background: #ffffff;
+    border-radius: 4px;
+    border: 1px solid #e8e8e8;
+    transition: all 0.3s ease;
+}
+
+.employee-detail-card:hover {
+    border-color: #1890ff;
+    box-shadow: 0 2px 4px rgba(24, 144, 255, 0.1);
+}
+
+.employee-detail-info {
+    margin-left: 8px;
+}
+
+.employee-detail-name {
+    font-size: 13px;
+    font-weight: 600;
+    color: #1f2937;
+}
+
+.employee-detail-email {
+    font-size: 11px;
+    color: #8c8c8c;
+}
+
+/* Scrollable employee list in popup */
+.employee-popup-list {
+    background: #fafafa;
+    padding: 12px;
+    border-radius: 6px;
+    margin-top: 8px;
+    max-height: 200px;
+    overflow-y: auto;
+    scrollbar-width: thin;
+    scrollbar-color: #d9d9d9 #f0f0f0;
+}
+
+.employee-popup-list::-webkit-scrollbar {
+    width: 6px;
+}
+
+.employee-popup-list::-webkit-scrollbar-track {
+    background: #f0f0f0;
+    border-radius: 3px;
+}
+
+.employee-popup-list::-webkit-scrollbar-thumb {
+    background: #d9d9d9;
+    border-radius: 3px;
+}
+
+.employee-popup-list::-webkit-scrollbar-thumb:hover {
+    background: #bfbfbf;
+}
+
+/* Empty state for employee list */
+.employee-list-empty {
+    text-align: center;
+    color: #8c8c8c;
+    font-style: italic;
+    padding: 16px;
+    background: #f9f9f9;
+    border-radius: 4px;
+    border: 1px dashed #d9d9d9;
+}
+
+/* Animation for employee list items */
+.employee-list-container {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.employee-list-container > * {
+    animation: fadeInUp 0.3s ease-out;
+}
+
+@keyframes fadeInUp {
+    0% {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}

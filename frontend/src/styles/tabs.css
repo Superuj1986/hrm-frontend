@@ -1,0 +1,145 @@
+/* Custom styles for Ant Design Tabs to improve visibility */
+.ant-tabs-tab {
+    color: #333 !important;
+    font-weight: 500;
+    background-color: transparent !important;
+}
+
+.ant-tabs-tab:hover {
+    color: #1890ff !important;
+    background-color: #f0f8ff !important;
+}
+
+.ant-tabs-tab.ant-tabs-tab-active {
+    color: #1890ff !important;
+    font-weight: 600;
+    background-color: #e6f7ff !important;
+}
+
+.ant-tabs-tab.ant-tabs-tab-active .ant-tabs-tab-btn {
+    color: #1890ff !important;
+}
+
+.ant-tabs-ink-bar {
+    background-color: #1890ff !important;
+}
+
+/* Improve tab bar background */
+.ant-tabs-nav {
+    background-color: #ffffff !important;
+    border-radius: 8px 8px 0 0;
+    padding: 0 16px;
+}
+
+.ant-tabs-content-holder {
+    background-color: #ffffff;
+    border-radius: 0 0 8px 8px;
+}
+
+/* Ensure good contrast for tab labels */
+.ant-tabs-tab-btn {
+    color: #333 !important;
+    transition: all 0.3s ease !important;
+}
+
+.ant-tabs-tab-active .ant-tabs-tab-btn {
+    color: #1890ff !important;
+}
+
+.ant-tabs-tab:hover .ant-tabs-tab-btn {
+    color: #1890ff !important;
+}
+
+/* Fix for tab icons */
+.ant-tabs-tab .anticon {
+    color: inherit !important;
+    margin-right: 6px !important;
+}
+
+/* Active tab styling */
+.ant-tabs-tab-active .anticon {
+    color: #1890ff !important;
+}
+
+/* Hover state for better UX */
+.ant-tabs-tab:hover .anticon {
+    color: #1890ff !important;
+}
+
+/* Ensure text is always visible */
+.ant-tabs-tab span {
+    color: inherit !important;
+}
+
+/* Fix for any nested elements */
+.ant-tabs-tab * {
+    color: inherit !important;
+}
+
+/* Remove default tab background */
+.ant-tabs-tab::before {
+    display: none !important;
+}
+
+/* Better spacing */
+.ant-tabs-tab {
+    margin: 0 4px !important;
+    padding: 8px 16px !important;
+    border-radius: 6px 6px 0 0 !important;
+}
+
+/* Override any conflicting styles */
+.ant-tabs-tab.ant-tabs-tab-active {
+    background-color: #e6f7ff !important;
+    border-bottom: 2px solid #1890ff !important;
+}
+
+/* Ensure tab content is always visible */
+.ant-tabs-tab-content {
+    color: inherit !important;
+}
+
+/* Fix for disabled tabs */
+.ant-tabs-tab.ant-tabs-tab-disabled {
+    color: #bfbfbf !important;
+    background-color: #f5f5f5 !important;
+}
+
+/* Ensure proper contrast in all states */
+.ant-tabs-tab:not(.ant-tabs-tab-active):not(:hover) {
+    color: #333 !important;
+    background-color: transparent !important;
+}
+
+/* Utility class for consistent tab styling */
+.tabs-enhanced .ant-tabs-tab {
+    color: #333 !important;
+    font-weight: 500 !important;
+    background-color: transparent !important;
+    transition: all 0.3s ease !important;
+}
+
+.tabs-enhanced .ant-tabs-tab:hover {
+    color: #1890ff !important;
+    background-color: #f0f8ff !important;
+}
+
+.tabs-enhanced .ant-tabs-tab.ant-tabs-tab-active {
+    color: #1890ff !important;
+    font-weight: 600 !important;
+    background-color: #e6f7ff !important;
+    border-bottom: 2px solid #1890ff !important;
+}
+
+/* Fix for specific tab containers */
+.ant-tabs-card .ant-tabs-tab {
+    color: #333 !important;
+    background-color: #fafafa !important;
+    border: 1px solid #d9d9d9 !important;
+}
+
+.ant-tabs-card .ant-tabs-tab.ant-tabs-tab-active {
+    color: #1890ff !important;
+    background-color: #ffffff !important;
+    border-bottom-color: #ffffff !important;
+}
